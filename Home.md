@@ -1,6 +1,6 @@
 Wiki para el repo correspondiente al material del grupo 40 de Ingeniería de Software 2 - 2018
 
 Integrantes:
-Federico Guillemet (fpguille@gmail.com)
+Federico Guillemet (federico.guillemet@gmail.com)
 Guillermo Picci (gpicci@gmail.com)
 Leandro Svetlich (leandrosvetlich@gmail.com)

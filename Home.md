@@ -4,3 +4,7 @@ Integrantes:
 Federico Guillemet (federico.guillemet@gmail.com)
 Guillermo Picci (gpicci@gmail.com)
 Leandro Svetlich (leandrosvetlich@gmail.com)
+
+Link primera entrega:
+https://github.com/gpicci/ing2grupo40/tree/master/Docs/Entrega1
+

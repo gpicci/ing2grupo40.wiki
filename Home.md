@@ -5,6 +5,9 @@ Federico Guillemet (federico.guillemet@gmail.com)
 Guillermo Picci (gpicci@gmail.com)
 Leandro Svetlich (leandrosvetlich@gmail.com)
 
+Link segunda entrega:
+https://github.com/gpicci/ing2grupo40/tree/master/Docs/Entrega2
+
 Link corrección primera entrega:
 https://github.com/gpicci/ing2grupo40/tree/master/Docs/Entrega1%20-%20correccion
 
